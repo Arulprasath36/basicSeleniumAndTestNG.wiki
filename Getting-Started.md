@@ -11,3 +11,4 @@ Since Java is a familiar and globally used programming language I will write all
    http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 2. Download and Install Eclipse from the official website according to your OS.
 3. Download the Selenium server Jar from http://www.seleniumhq.org/download/
+4. Download Firefox Gecko driver from their official Github page.
