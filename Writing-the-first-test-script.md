@@ -8,3 +8,7 @@ Steps (Please follow these if you are completely new to programming and Eclipse)
 3. There will be an src folder. Right-click on that -> New -> Package ->Give a suitable package name (com.selenium.learning)
 4. Right click on that package -> new Class -> Give a name to the class (OpenGoogle)
 5. Copy the code from code segment and paste in the main method of your OpenGoogle class.
+
+or
+
+Copy the code from this link https://github.com/Arulprasath36/TestAutomationExamples/tree/master/automationWithSelenium/src/seleniumBasics
