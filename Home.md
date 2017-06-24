@@ -1,1 +1,1 @@
-Welcome to the TestAutomationExamples wiki!
+Welcome to the TestAutomationExamples wiki! In this GitHub repository, you will learn all the basics and advanced concepts of test automation using selenium and various other methodologies. You are free to download and use the codes for learning purpose. In case you have any doubts or queries you can very well contact me.
